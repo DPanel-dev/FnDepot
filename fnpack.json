@@ -81,6 +81,23 @@
               "sha256": "fd7f338af21d3a4bce099c2e71ce82db22536202a40034027c82e6c9435ee5e7"
             }
           }
+        },
+        "1.11.4-107": {
+          "changelog": "",
+          "updated_at": "2026-12-18T11:08:35Z",
+          "os_min_version": "1.1.31",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/donknap/dpanel/releases/download/v1.11.4/dpanel-amd64.fpk",
+              "size": 30862981,
+              "sha256": "572af35fb0f57ada258a6ebb61f26af4d73b4ed1a27f6dda0baa903566f2a237"
+            },
+            "arm": {
+              "download_url": "https://github.com/donknap/dpanel/releases/download/v1.11.4/dpanel-arm64.fpk",
+              "size": 28727290,
+              "sha256": "91037bda22cc0768b6a168f7a71f14685a43d2690fc7dd1679ced6392ecb5632"
+            }
+          }
         }
       }
     }
