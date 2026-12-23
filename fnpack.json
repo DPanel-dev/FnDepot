@@ -98,6 +98,23 @@
               "sha256": "91037bda22cc0768b6a168f7a71f14685a43d2690fc7dd1679ced6392ecb5632"
             }
           }
+        },
+        "1.11.4-108": {
+          "changelog": "feat: install, configure, update, and uninstall system plugins\nfeat: upload system plugin packages from your computer\nfeat: let plugins query panel resources through the Plugin SDK\nfeat: support host directories and named volumes for persistent plugin data\nfeat: access plugin pages through a unified panel proxy using your panel login\nfeat: select target platforms when creating or rebuilding a Buildx builder\nfeat: use `system:safe-mode` to suspend two-factor authentication for all clients for 60 seconds\nfeat: use `system:reset --two-fa` to clear two-factor authentication settings or `system:reset --passkey` to disable Passkey login without deleting registered passkeys\nfeat: support initialization, installation, and uninstallation scripts for Compose tasks\nfeat: update existing Compose tasks without forcing an image pull\nfeat: detect the panel container automatically to reduce reliance on `APP_NAME`\nfeat: set a separate SMTP username and test recipient for email notifications\n\nfix: handle cache directory permission errors when switching from root to a regular user (#337)\nfix: prevent a single invalid Compose task from leaving the entire task list blank (#340)\nfix: handle single quotes in scheduled scripts that run inside containers (#343)\nfix: pass configured environment variables to scheduled scripts inside containers\nfix: prevent regular builds from unexpectedly switching the Buildx context\nfix: check the selected release channel after switching between stable and beta versions\nfix: address an issue that could prevent the panel container from starting after a server reboot\nfix: remove stale files when syncing the App Store\nfix: prevent image pulls from hanging when a registry mirror stops responding before the download starts\n\nrefactor: improve App Store details and installation forms\nrefactor: show links to the official website, GitHub repository, and documentation in App Store details\nrefactor: preserve local plugins during plugin store sync and skip invalid local manifests\nrefactor: skip the installation form for plugins that require no configuration\nrefactor: show errors for update checks, image pulls, and container upgrades separately in the container update list\nrefactor: detect when a local image tag points to a different image than the one a container is using\nrefactor: streamline Compose task deployment and directory synchronization\nrefactor: adjust the order of directory synchronization and configuration validation in Compose Save and Deploy\nrefactor: improve registry mirror selection and failover during image pulls\nrefactor: improve task logs and progress indicators\nrefactor: run scheduled scripts as files inside containers and retain output when a script fails\nrefactor: show more useful error messages when API requests fail\n\n<br/>\n<br/>\n\n增加 系统插件功能，支持插件的安装、配置、更新及卸载\n增加 支持从本地上传系统插件包\n增加 插件可通过插件 SDK 查询面板资源\n增加 插件支持使用宿主机目录或命名卷持久化数据\n增加 系统插件统一访问入口，支持通过面板代理访问插件页面，沿用面板登录认证\n增加 创建或重建 Buildx 构建环境时支持选择目标平台\n增加 `system:safe-mode` 命令，可为所有客户端临时停用双因素认证 60 秒\n增加 `system:reset` 命令支持通过 `--two-fa` 清除双因素认证配置，通过 `--passkey` 关闭 Passkey 登录并保留已注册的通行密钥\n增加 Compose 任务支持初始化、安装及卸载脚本\n增加 更新已部署的 Compose 任务时可选择不强制拉取镜像\n增加 面板容器自动识别，减少对 `APP_NAME` 环境变量的依赖\n增加 邮件通知支持独立配置 SMTP 用户名及测试收件邮箱\n\n修复 使用 root 用户启动后切换普通用户启动时目录权限不足的问题（#337）\n修复 单个 Compose 任务配置异常导致整个任务列表空白的问题（#340）\n修复 容器计划任务脚本包含单引号时执行失败的问题（#343）\n修复 容器计划任务中配置的环境变量不生效的问题\n修复 普通构建后 Buildx 上下文可能意外切换的问题\n修复 切换正式版与测试版后仍按原版本通道检查更新的问题\n修复 服务器重启后面板容器可能无法正常启动的问题\n修复 应用商店同步后旧文件未被正确清理的问题\n修复 镜像加速地址无响应导致拉取长时间卡住的问题\n\n优化 应用商店详情及安装配置表单\n优化 应用商店详情，增加官网、GitHub 仓库及使用文档入口\n优化 插件商店同步，保留本地插件并跳过清单异常的本地插件\n优化 插件安装流程，无需配置的插件可跳过表单直接安装\n优化 容器更新列表，分别展示更新检测、镜像拉取及容器更新时的错误信息\n优化 容器更新检测，支持识别本地同名标签已指向其他镜像的情况\n优化 Compose 任务部署及目录同步流程\n优化 Compose 任务“保存并部署”时的目录同步及配置校验顺序\n优化 镜像拉取加速地址的选择及失败切换机制\n优化 任务执行日志及进度展示\n优化 容器计划任务，改为直接执行脚本文件，执行失败时保留已输出的日志\n优化 接口请求失败时的错误提示\n",
+          "updated_at": "2026-12-23T09:17:18Z",
+          "os_min_version": "1.1.31",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/donknap/dpanel/releases/download/v1.11.4/dpanel-amd64.fpk",
+              "size": 30893600,
+              "sha256": "e4735271d17c4edec0ae2b9f1dd4178f077c96ec5448853dc4168be626540f42"
+            },
+            "arm": {
+              "download_url": "https://github.com/donknap/dpanel/releases/download/v1.11.4/dpanel-arm64.fpk",
+              "size": 28757947,
+              "sha256": "13cbd45de7f7691c56f7ed5983db56faab6abbeccd5cfdd4c760538a0bcbac60"
+            }
+          }
         }
       }
     }
